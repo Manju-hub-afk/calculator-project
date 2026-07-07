@@ -9,6 +9,16 @@ Array.from(buttons).forEach((button)=> {
         else if (e.target.innerHTML == 'C') {
           string = ""
           document.querySelector("input").value = string;
+        } 
+        else if (e.target.innerHTML == 'M+') {
+          let increment = eval(string); 
+          string = (Number(increment) + 1).toString(); 
+          document.querySelector("input").value = string;
+        }
+        else if (e.target.innerHTML == 'M-') {
+          let decrement = eval(string); 
+          string = (Number(decrement) - 1).toString(); 
+          document.querySelector("input").value = string;
         } else {
           console.log(e.target);
           string = string + e.target.innerHTML;
